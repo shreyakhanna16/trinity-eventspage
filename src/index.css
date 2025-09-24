@@ -1,0 +1,73 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Copperplate+Gothic+29+AB:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Coldiac:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arapey:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Circe+Contrast:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cooper+BT:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=The+Seasons:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0a0f1c;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.font-copperplate {
+  font-family: 'Copperplate Gothic 29 AB', serif;
+}
+
+.font-coldiac {
+  font-family: 'Coldiac', serif;
+}
+
+.font-arapey {
+  font-family: 'Arapey', serif;
+}
+
+.font-circe {
+  font-family: 'Circe Contrast', sans-serif;
+}
+
+.font-cooper {
+  font-family: 'Cooper BT', serif;
+}
+
+.font-seasons {
+  font-family: 'The Seasons', serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.parchment-card {
+  background-image: url('../assets/images/20250727_1941_Vintage Parchment Design.png');
+  background-size: cover;
+  background-position: center;
+  padding: 2rem;
+  border-radius: 12px;
+  color: #3d2000;
+}
+
+.text-gold {
+  color: #f3cf9b; /* Updated to specified color */
+}
+
+.text-grey-orange {
+  color: #dbab6a; /* GreyOrange for event headings */
+}
+
+.text-light-grey {
+  color: #d9d9d9; /* Light Grey for date/venue */
+}
